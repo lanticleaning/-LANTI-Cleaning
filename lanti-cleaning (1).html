@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ============================================================
+     LANTI CLEANING WEBSITE
+     Built with Claude · Hosted on Netlify · Forms via Formspree
+     
+     HOW TO EDIT THIS FILE:
+     - Use Ctrl+F (or Cmd+F on Mac) to search for any text
+     - Change the text between > and < symbols
+     - To update phone: search "EDIT PHONE"
+     - To update email: search "EDIT EMAIL"
+     - To connect the form: search "FORMSPREE"
+     - To add a city: search "EDIT: Add or remove"
+     - To update reviews: search "EDIT: Replace these"
+     ============================================================ -->
+
+<!-- SEO: Page title — shows up in Google search results -->
+<title>LANTI Cleaning | Professional Cleaning Services NYC, NJ, Westchester & PA</title>
+
+<!-- SEO: Description shown under your site name in Google -->
+<meta name="description" content="LANTI Cleaning offers professional residential, commercial, deep cleaning and move in/out services across NYC's 5 boroughs, Yonkers, New Rochelle, Bronxville, Fort Lee NJ, Edgewater NJ, Cliffside Park NJ, and Allentown PA. Book online today.">
+
+<!-- SEO: Keywords Google uses to understand your business -->
+<meta name="keywords" content="cleaning service NYC, house cleaning New York, cleaning service Yonkers, cleaning service New Rochelle, cleaning Fort Lee NJ, cleaning Edgewater NJ, cleaning Cliffside Park NJ, cleaning Allentown PA, deep cleaning NYC, move out cleaning NYC, commercial cleaning NYC, residential cleaning Bronx Brooklyn Queens Manhattan Staten Island">
+
+<meta name="robots" content="index, follow">
+<meta name="geo.region" content="US-NY">
+<meta name="geo.placename" content="New York City">
+
+<!-- Social sharing preview (WhatsApp, Facebook, etc.) -->
+<meta property="og:title" content="LANTI Cleaning | NYC, NJ & PA Professional Cleaning">
+<meta property="og:description" content="Trusted professional cleaning across NYC, Westchester, New Jersey & Pennsylvania. Book online in minutes.">
+<meta property="og:type" content="website">
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --navy: #0d2340; --blue: #1a56a0; --blue-light: #e8f1fb;
+    --blue-mid: #4a8fd4; --accent: #3acca8; --accent-light: #e2faf4;
+    --white: #ffffff; --off-white: #f7f9fc; --text: #0d2340;
+    --text-muted: #5a6a80; --border: #d8e5f3;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'DM Sans', sans-serif; color: var(--text); background: var(--white); line-height: 1.6; }
+
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(255,255,255,0.95); backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border); padding: 0 2rem;
+    display: flex; align-items: center; justify-content: space-between; height: 68px;
+  }
+  .nav-logo { font-family: 'DM Serif Display', serif; font-size: 1.6rem; color: var(--navy); letter-spacing: -0.02em; text-decoration: none; }
+  .nav-logo span { color: var(--blue-mid); }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a { text-decoration: none; font-size: 0.9rem; font-weight: 500; color: var(--text-muted); transition: color 0.2s; }
+  .nav-links a:hover { color: var(--navy); }
+  .nav-cta { background: var(--navy); color: var(--white) !important; padding: 0.55rem 1.4rem; border-radius: 100px; transition: background 0.2s !important; }
+  .nav-cta:hover { background: var(--blue) !important; }
+
+  .hero { padding: 140px 2rem 100px; max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 8px; background: var(--accent-light); color: #0d8c6f; font-size: 0.78rem; font-weight: 600; padding: 6px 14px; border-radius: 100px; margin-bottom: 1.5rem; letter-spacing: 0.04em; text-transform: uppercase; }
+  .hero-badge::before { content: ''; width: 7px; height: 7px; background: var(--accent); border-radius: 50%; display: inline-block; }
+  h1 { font-family: 'DM Serif Display', serif; font-size: clamp(2.4rem, 4vw, 3.4rem); line-height: 1.12; color: var(--navy); letter-spacing: -0.02em; margin-bottom: 1.2rem; }
+  h1 em { font-style: italic; color: var(--blue-mid); }
+  .hero-sub { font-size: 1.05rem; color: var(--text-muted); margin-bottom: 2rem; max-width: 440px; line-height: 1.7; }
+  .hero-btns { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+  .btn-primary { background: var(--navy); color: var(--white); padding: 0.8rem 2rem; border-radius: 100px; text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: background 0.2s, transform 0.15s; display: inline-block; }
+  .btn-primary:hover { background: var(--blue); transform: translateY(-1px); }
+  .btn-secondary { color: var(--navy); font-weight: 500; font-size: 0.95rem; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+  .btn-secondary::after { content: '→'; transition: transform 0.2s; }
+  .btn-secondary:hover::after { transform: translateX(4px); }
+  .hero-visual { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .hero-card { background: var(--off-white); border: 1px solid var(--border); border-radius: 16px; padding: 1.4rem; text-align: center; }
+  .hero-card:first-child { grid-column: 1 / -1; background: var(--navy); color: white; display: flex; align-items: center; gap: 1.2rem; text-align: left; }
+  .hero-card-icon { width: 52px; height: 52px; border-radius: 14px; background: rgba(255,255,255,0.12); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; flex-shrink: 0; }
+  .hero-stat { font-size: 1.8rem; font-weight: 600; }
+  .hero-stat-label { font-size: 0.82rem; opacity: 0.7; margin-top: 2px; }
+  .hero-card .big-num { font-family: 'DM Serif Display', serif; font-size: 2rem; color: var(--navy); line-height: 1; margin-bottom: 4px; }
+  .hero-card .small-label { font-size: 0.78rem; color: var(--text-muted); font-weight: 500; }
+
+  .section { padding: 80px 2rem; }
+  .section-inner { max-width: 1100px; margin: 0 auto; }
+  .section-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--blue-mid); margin-bottom: 0.75rem; }
+  h2 { font-family: 'DM Serif Display', serif; font-size: clamp(1.8rem, 3vw, 2.5rem); color: var(--navy); letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 1rem; }
+  .section-sub { color: var(--text-muted); font-size: 1rem; max-width: 520px; margin-bottom: 3rem; }
+
+  .areas-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.25rem; margin-bottom: 1.75rem; }
+  .area-group { background: var(--off-white); border: 1px solid var(--border); border-radius: 16px; padding: 1.4rem 1.5rem; }
+  .area-group-header { font-size: 0.9rem; font-weight: 600; color: var(--navy); margin-bottom: 0.9rem; display: flex; align-items: center; gap: 8px; }
+  .area-dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+  .area-dot.nyc { background: var(--blue-mid); }
+  .area-dot.westchester { background: var(--accent); }
+  .area-dot.nj { background: #e07b3a; }
+  .area-dot.pa { background: #9b5de5; }
+  .area-list { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+  .area-list li { font-size: 0.88rem; color: var(--text-muted); padding-left: 14px; position: relative; }
+  .area-list li::before { content: '–'; position: absolute; left: 0; color: var(--border); }
+  .areas-note { text-align: center; font-size: 0.88rem; color: var(--text-muted); padding: 1rem; background: var(--blue-light); border-radius: 12px; }
+  .areas-note a { color: var(--blue); font-weight: 600; text-decoration: none; }
+
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; }
+  .service-card { background: var(--off-white); border: 1px solid var(--border); border-radius: 18px; padding: 1.75rem 1.5rem; transition: border-color 0.2s, transform 0.2s; }
+  .service-card:hover { border-color: var(--blue-mid); transform: translateY(-3px); }
+  .service-icon { font-size: 1.8rem; margin-bottom: 1rem; }
+  .service-card h3 { font-size: 1.05rem; font-weight: 600; color: var(--navy); margin-bottom: 0.5rem; }
+  .service-card p { font-size: 0.88rem; color: var(--text-muted); line-height: 1.6; }
+
+  .why-section { background: var(--navy); padding: 80px 2rem; }
+  .why-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+  .why-section .section-label { color: var(--accent); }
+  .why-section h2 { color: white; }
+  .why-section .section-sub { color: rgba(255,255,255,0.6); }
+  .why-list { display: flex; flex-direction: column; gap: 1.25rem; }
+  .why-item { display: flex; gap: 1rem; align-items: flex-start; }
+  .why-check { width: 28px; height: 28px; background: var(--accent); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px; }
+  .why-check::after { content: '✓'; font-size: 0.75rem; color: white; font-weight: 700; }
+  .why-item-text h4 { font-size: 0.95rem; font-weight: 600; color: white; margin-bottom: 2px; }
+  .why-item-text p { font-size: 0.85rem; color: rgba(255,255,255,0.55); line-height: 1.5; }
+  .why-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .stat-box { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; padding: 1.5rem 1.25rem; text-align: center; }
+  .stat-box .num { font-family: 'DM Serif Display', serif; font-size: 2.2rem; color: white; line-height: 1; margin-bottom: 6px; }
+  .stat-box .lbl { font-size: 0.8rem; color: rgba(255,255,255,0.5); font-weight: 500; }
+
+  .booking-section { background: var(--off-white); padding: 80px 2rem; }
+  .booking-inner { max-width: 700px; margin: 0 auto; text-align: center; }
+  .booking-inner h2 { margin-bottom: 0.5rem; }
+  .booking-inner .section-sub { margin: 0 auto 2.5rem; }
+  .booking-form { background: var(--white); border: 1px solid var(--border); border-radius: 24px; padding: 2.5rem; text-align: left; }
+  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+  .form-group { display: flex; flex-direction: column; gap: 6px; }
+  .form-group.full { grid-column: 1 / -1; }
+  .form-group label { font-size: 0.82rem; font-weight: 600; color: var(--navy); }
+  .form-group input, .form-group select, .form-group textarea { padding: 0.7rem 1rem; border: 1.5px solid var(--border); border-radius: 10px; font-family: 'DM Sans', sans-serif; font-size: 0.92rem; color: var(--text); background: var(--white); transition: border-color 0.2s, box-shadow 0.2s; outline: none; appearance: none; width: 100%; }
+  .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--blue-mid); box-shadow: 0 0 0 3px rgba(26,86,160,0.1); }
+  .form-group textarea { resize: vertical; min-height: 100px; }
+  .form-group select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%235a6a80' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14L2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; padding-right: 2.5rem; }
+  .form-divider { border: none; border-top: 1px solid var(--border); margin: 1.5rem 0; }
+  .submit-btn { width: 100%; background: var(--navy); color: var(--white); border: none; padding: 1rem; border-radius: 12px; font-family: 'DM Sans', sans-serif; font-size: 1rem; font-weight: 600; cursor: pointer; transition: background 0.2s, transform 0.15s; margin-top: 0.5rem; }
+  .submit-btn:hover { background: var(--blue); transform: translateY(-1px); }
+  .submit-btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+  .form-note { text-align: center; font-size: 0.8rem; color: var(--text-muted); margin-top: 1rem; }
+  .success-msg { display: none; background: var(--accent-light); border: 1.5px solid var(--accent); border-radius: 12px; padding: 1.5rem; text-align: center; color: #0d8c6f; font-weight: 600; font-size: 0.95rem; }
+  .error-msg { display: none; background: #fef2f2; border: 1.5px solid #fca5a5; border-radius: 12px; padding: 1rem; text-align: center; color: #b91c1c; font-size: 0.88rem; margin-top: 1rem; }
+
+  .testimonials-section { padding: 80px 2rem; }
+  .testimonials-inner { max-width: 1100px; margin: 0 auto; }
+  .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
+  .testimonial-card { background: var(--off-white); border: 1px solid var(--border); border-radius: 18px; padding: 1.75rem; }
+  .stars { color: #f5a623; font-size: 0.85rem; letter-spacing: 2px; margin-bottom: 0.8rem; }
+  .testimonial-card p { font-size: 0.92rem; color: var(--text); line-height: 1.65; margin-bottom: 1rem; }
+  .testimonial-author { font-size: 0.82rem; font-weight: 600; color: var(--navy); }
+  .testimonial-location { font-size: 0.78rem; color: var(--text-muted); }
+
+  footer { background: var(--navy); color: rgba(255,255,255,0.7); padding: 3rem 2rem; text-align: center; }
+  .footer-logo { font-family: 'DM Serif Display', serif; font-size: 1.5rem; color: white; margin-bottom: 0.5rem; }
+  .footer-logo span { color: var(--blue-mid); }
+  .footer-tagline { font-size: 0.85rem; margin-bottom: 1.5rem; }
+  .footer-contact { display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; font-size: 0.85rem; margin-bottom: 1.5rem; }
+  .footer-contact a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s; }
+  .footer-contact a:hover { color: white; }
+  .footer-copy { font-size: 0.78rem; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.25rem; margin-top: 1.25rem; }
+
+  @media (max-width: 768px) {
+    .hero { grid-template-columns: 1fr; padding: 110px 1.5rem 60px; gap: 2.5rem; }
+    .why-inner { grid-template-columns: 1fr; gap: 3rem; }
+    .form-grid { grid-template-columns: 1fr; }
+    .form-group.full { grid-column: auto; }
+    .nav-links { display: none; }
+    .booking-form { padding: 1.75rem 1.25rem; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nav-logo">LANTI<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#areas">Areas</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#booking" class="nav-cta">Book Now</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div>
+    <div class="hero-badge">NYC · NJ · Westchester · PA</div>
+    <h1>A <em>spotless</em> space, every single time</h1>
+    <p class="hero-sub">LANTI Cleaning delivers professional residential and commercial cleaning services across New York City, New Jersey, Westchester, and the Lehigh Valley. Reliable, thorough, and trusted by hundreds of clients.</p>
+    <div class="hero-btns">
+      <a href="#booking" class="btn-primary">Book a Cleaning</a>
+      <a href="#services" class="btn-secondary">See our services</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card">
+      <div class="hero-card-icon">✦</div>
+      <div>
+        <div class="hero-stat">Trusted NYC Cleaners</div>
+        <div class="hero-stat-label">Insured, vetted, and professional team</div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <!-- EDIT: Update your Google rating here once you have reviews -->
+      <div class="big-num">4.9★</div>
+      <div class="small-label">Google Rating</div>
+    </div>
+    <div class="hero-card">
+      <div class="big-num">100%</div>
+      <div class="small-label">Satisfaction Guarantee</div>
+    </div>
+  </div>
+</section>
+
+<!-- AREAS WE SERVE — All city names help Google rank you locally -->
+<section class="section" id="areas">
+  <div class="section-inner">
+    <div class="section-label">Coverage</div>
+    <h2>Areas we serve</h2>
+    <p class="section-sub">From the five boroughs to the tri-state area — we come to you.</p>
+    <div class="areas-grid">
+      <div class="area-group">
+        <div class="area-group-header"><span class="area-dot nyc"></span>New York City</div>
+        <!-- EDIT: Add or remove NYC boroughs here -->
+        <ul class="area-list">
+          <li>Manhattan</li>
+          <li>Brooklyn</li>
+          <li>Queens</li>
+          <li>The Bronx</li>
+          <li>Staten Island</li>
+        </ul>
+      </div>
+      <div class="area-group">
+        <div class="area-group-header"><span class="area-dot westchester"></span>Westchester County, NY</div>
+        <!-- EDIT: Add or remove Westchester cities here -->
+        <ul class="area-list">
+          <li>Yonkers</li>
+          <li>Bronxville</li>
+          <li>New Rochelle</li>
+        </ul>
+      </div>
+      <div class="area-group">
+        <div class="area-group-header"><span class="area-dot nj"></span>New Jersey</div>
+        <!-- EDIT: Add or remove NJ cities here -->
+        <ul class="area-list">
+          <li>Fort Lee</li>
+          <li>Edgewater</li>
+          <li>Cliffside Park</li>
+        </ul>
+      </div>
+      <div class="area-group">
+        <div class="area-group-header"><span class="area-dot pa"></span>Pennsylvania</div>
+        <!-- EDIT: Add or remove PA cities here -->
+        <ul class="area-list">
+          <li>Allentown (Lehigh County)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="areas-note">
+      Don't see your area? <a href="#booking">Contact us</a> — we may still be able to help.
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="section-inner">
+    <div class="section-label">What we offer</div>
+    <h2>Services built for NYC living</h2>
+    <p class="section-sub">Whether it's your home, office, or a big move — we have the right clean for you.</p>
+    <div class="services-grid">
+      <!-- EDIT: Update service descriptions below -->
+      <div class="service-card">
+        <div class="service-icon">🏠</div>
+        <h3>Residential Cleaning</h3>
+        <p>Regular home cleaning tailored to your schedule — weekly, bi-weekly, or monthly. We treat your home like our own.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🏢</div>
+        <h3>Commercial Cleaning</h3>
+        <p>Office and commercial space cleaning to keep your workplace spotless and professional — on your schedule.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">✨</div>
+        <h3>Deep Cleaning</h3>
+        <p>A thorough top-to-bottom clean that reaches every corner. Perfect for seasonal refreshes or first-time clients.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📦</div>
+        <h3>Move In / Move Out</h3>
+        <p>Stress-free move in or move out cleans. We leave the space immaculate so you get your deposit back.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why-section" id="why">
+  <div class="why-inner">
+    <div>
+      <div class="section-label">Why LANTI</div>
+      <h2>NYC cleaning done right</h2>
+      <p class="section-sub">We know what New Yorkers need — fast, reliable service with results you can see.</p>
+      <div class="why-list">
+        <div class="why-item"><div class="why-check"></div><div class="why-item-text"><h4>Fully insured & vetted team</h4><p>Every cleaner is background-checked, insured, and trained to our standards.</p></div></div>
+        <div class="why-item"><div class="why-check"></div><div class="why-item-text"><h4>Eco-friendly products</h4><p>Safe for your family, pets, and the environment — without compromising on clean.</p></div></div>
+        <div class="why-item"><div class="why-check"></div><div class="why-item-text"><h4>Easy online booking</h4><p>Book in minutes, get a confirmation instantly. No back-and-forth needed.</p></div></div>
+        <div class="why-item"><div class="why-check"></div><div class="why-item-text"><h4>Satisfaction guarantee</h4><p>Not happy? We'll come back and make it right — no questions asked.</p></div></div>
+      </div>
+    </div>
+    <div class="why-stats">
+      <!-- EDIT: Update these numbers as your business grows -->
+      <div class="stat-box"><div class="num">500+</div><div class="lbl">Cleanings completed</div></div>
+      <div class="stat-box"><div class="num">4.9</div><div class="lbl">Average Google rating</div></div>
+      <div class="stat-box"><div class="num">5</div><div class="lbl">NYC boroughs served</div></div>
+      <div class="stat-box"><div class="num">100%</div><div class="lbl">Satisfaction guarantee</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING FORM -->
+<section class="booking-section" id="booking">
+  <div class="booking-inner">
+    <div class="section-label">Book Online</div>
+    <h2>Request a cleaning</h2>
+    <p class="section-sub">Fill out the form below and we'll reach out within a few hours to confirm your booking.</p>
+    <div class="booking-form">
+
+      <!--
+        FORMSPREE SETUP (takes 5 minutes):
+        1. Go to formspree.io and sign up free with your email
+        2. Click "New Form" — name it "LANTI Booking"
+        3. Copy the form ID they give you (looks like: xyzabc12)
+        4. Replace YOUR_FORMSPREE_ID below with that ID
+        5. Save and re-upload to Netlify — done! You'll get emails instantly
+      -->
+      <form id="bookingForm" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="fname">First Name</label>
+            <input type="text" id="fname" name="first_name" placeholder="Jane" required>
+          </div>
+          <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input type="text" id="lname" name="last_name" placeholder="Smith" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="(212) 555-0100" required>
+          </div>
+          <div class="form-group full">
+            <label for="address">Property Address</label>
+            <input type="text" id="address" name="address" placeholder="123 Main St, Brooklyn, NY 11201" required>
+          </div>
+          <hr class="form-divider" style="grid-column: 1 / -1;">
+          <div class="form-group">
+            <label for="service">Service Type</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Select a service</option>
+              <option>Residential / Home Cleaning</option>
+              <option>Commercial / Office Cleaning</option>
+              <option>Deep Cleaning</option>
+              <option>Move In / Move Out Cleaning</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="frequency">Frequency</label>
+            <select id="frequency" name="frequency">
+              <option value="" disabled selected>How often?</option>
+              <option>One-time</option>
+              <option>Weekly</option>
+              <option>Bi-weekly</option>
+              <option>Monthly</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="date">Preferred Date</label>
+            <input type="date" id="date" name="preferred_date" required>
+          </div>
+          <div class="form-group">
+            <label for="time">Preferred Time</label>
+            <select id="time" name="preferred_time">
+              <option value="" disabled selected>Select a time</option>
+              <option>8:00 AM – 10:00 AM</option>
+              <option>10:00 AM – 12:00 PM</option>
+              <option>12:00 PM – 2:00 PM</option>
+              <option>2:00 PM – 4:00 PM</option>
+              <option>4:00 PM – 6:00 PM</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label for="notes">Special Instructions (optional)</label>
+            <textarea id="notes" name="notes" placeholder="e.g. Number of rooms, pets at home, access instructions, areas to focus on..."></textarea>
+          </div>
+        </div>
+        <button type="submit" class="submit-btn">Submit Booking Request →</button>
+        <p class="form-note">🔒 Your information is secure. We typically respond within 2–4 hours.</p>
+      </form>
+      <div class="success-msg" id="successMsg">
+        ✅ Booking request received! We'll contact you within a few hours to confirm.
+      </div>
+      <div class="error-msg" id="errorMsg">
+        ⚠️ Something went wrong. Please try again or call us directly.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials-section" id="testimonials">
+  <div class="testimonials-inner">
+    <div class="section-label">Happy clients</div>
+    <h2>What our clients say</h2>
+    <p class="section-sub" style="margin-bottom: 2.5rem;">Real reviews from real clients across the tri-state area.</p>
+    <div class="testimonials-grid">
+      <!-- EDIT: Replace these 3 cards with your real Google reviews -->
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"LANTI cleaned my apartment before a move and it was absolutely immaculate. Highly recommend for anyone in Brooklyn!"</p>
+        <div class="testimonial-author">Maria G.</div>
+        <div class="testimonial-location">Brooklyn, NY</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Our office has never looked this good. Reliable, professional, and easy to schedule. We've been using them every two weeks."</p>
+        <div class="testimonial-author">James T.</div>
+        <div class="testimonial-location">Midtown Manhattan, NY</div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>"Deep cleaning service was worth every penny. They got into every corner and the apartment looked brand new. 10/10."</p>
+        <div class="testimonial-author">Priya N.</div>
+        <div class="testimonial-location">Astoria, Queens, NY</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">LANTI<span>.</span></div>
+  <div class="footer-tagline">Professional Cleaning Services · NYC · NJ · Westchester · Lehigh Valley PA</div>
+  <div class="footer-contact">
+    <!-- EDIT PHONE: Replace with your real number in both the href and the visible text -->
+    <a href="tel:+12125550100">(212) 555-0100</a>
+    <!-- EDIT EMAIL: Replace with your real email in both places -->
+    <a href="mailto:hello@lanticleaning.com">hello@lanticleaning.com</a>
+    <!-- EDIT GOOGLE MAPS: Paste your Google Maps share link inside the href="" -->
+    <a href="#" target="_blank">Find us on Google Maps</a>
+  </div>
+  <div class="footer-copy">© 2026 LANTI Cleaning. All rights reserved. · Serving NYC, NJ, Westchester & PA</div>
+</footer>
+
+<script>
+  // Set min booking date to today
+  const dateInput = document.getElementById('date');
+  dateInput.setAttribute('min', new Date().toISOString().split('T')[0]);
+
+  // Form submission with Formspree
+  document.getElementById('bookingForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const btn = this.querySelector('.submit-btn');
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
+    try {
+      const res = await fetch(this.action, {
+        method: 'POST',
+        body: new FormData(this),
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        this.style.display = 'none';
+        document.getElementById('successMsg').style.display = 'block';
+      } else {
+        document.getElementById('errorMsg').style.display = 'block';
+        btn.textContent = 'Submit Booking Request →';
+        btn.disabled = false;
+      }
+    } catch {
+      document.getElementById('errorMsg').style.display = 'block';
+      btn.textContent = 'Submit Booking Request →';
+      btn.disabled = false;
+    }
+  });
+</script>
+
+<!--
+  GOOGLE STRUCTURED DATA — invisible to visitors, helps Google understand your business
+  EDIT: Update phone, email, and url once your domain is set
+-->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "LANTI Cleaning",
+  "description": "Professional residential and commercial cleaning services across NYC, New Jersey, Westchester, and Pennsylvania.",
+  "telephone": "+1-212-555-0100",
+  "email": "hello@lanticleaning.com",
+  "url": "https://lanticleaning.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "New York City",
+    "addressRegion": "NY",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    "Manhattan, NY","Brooklyn, NY","Queens, NY","The Bronx, NY","Staten Island, NY",
+    "Yonkers, NY","Bronxville, NY","New Rochelle, NY",
+    "Fort Lee, NJ","Edgewater, NJ","Cliffside Park, NJ",
+    "Allentown, PA"
+  ],
+  "serviceType": ["Residential Cleaning","Commercial Cleaning","Deep Cleaning","Move In/Out Cleaning"],
+  "priceRange": "$$",
+  "openingHours": "Mo-Sa 08:00-18:00"
+}
+</script>
+
+</body>
+</html>
